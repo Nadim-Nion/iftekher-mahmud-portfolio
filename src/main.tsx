@@ -1,34 +1,9 @@
 import "@fontsource-variable/dm-sans";
-import { Plus } from "lucide-react";
 import { createRoot } from "react-dom/client";
 import { Credentials } from "./Credentials";
-import { email, linkedin, roles, skills } from "./data";
+import { email, linkedin, skills } from "./data";
 import "./style.css";
 
-function Experience() {
-  return (
-    <section id="experience" className="block-section">
-      <h2>Experience</h2>
-      {roles.map(({ company, role, dates, body }, i) => (
-        <details
-          className="group border-t border-black/15"
-          key={company}
-          open={i === 0}
-        >
-          <summary className="flex items-center py-6 gap-3 cursor-pointer">
-            <div className="grow">
-              <h3>{company}</h3>
-              {role}
-            </div>
-            <small>{dates}</small>
-            <Plus className="shrink-0 group-open:rotate-45" />
-          </summary>
-          <p className="max-w-3xl leading-7 pb-7 text-stone-600">{body}</p>
-        </details>
-      ))}
-    </section>
-  );
-}
 function Education() {
   return (
     <section id="education" className="block-section grid gap-8 md:grid-cols-2">
