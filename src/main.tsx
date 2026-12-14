@@ -1,14 +1,8 @@
 import "@fontsource-variable/dm-sans";
 import { createRoot } from "react-dom/client";
-import { Credentials } from "./Credentials";
 import { email, linkedin } from "./data";
 import "./style.css";
-import { Header } from "./components/Header";
-import { Experience } from "./components/Experience";
-import { Education } from "./components/Education";
-// @ts-ignore - Intro.jsx is a JavaScript component and does not provide a declaration file
-import { Intro } from "./components/Intro";
-
+import { Credentials, Education, Experience, Header, Intro } from "./index";
 
 function App() {
   return (
