@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@theme {
+  --color-paper: #faf9f5;
+  --color-accent: #cb431d;
+  --font-sans: "DM Sans Variable", sans-serif;
+}
+@layer base {
+  body {
+    @apply bg-paper text-[#191916];
+  }
+  button {
+    cursor: pointer;
+  }
+  h1 {
+    font-size: clamp(3.7rem, 18vw, 6rem);
+  }
+  @media (min-width: 48rem) {
+    h1 {
+      font-size: min(9vw, 7.5rem);
+    }
+  }
+  h2 {
+    @apply text-4xl sm:text-5xl font-bold tracking-tighter mb-8;
+  }
+  h3 {
+    @apply font-bold text-xl sm:text-2xl tracking-tight mb-1;
+  }
+  :is(h1, h2, header a) > span {
+    @apply text-accent;
+  }
+  :focus-visible {
+    outline: 3px solid #2464ba;
+    outline-offset: 4px;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+@layer components {
+  .pill {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-black/20 px-3 py-3 text-xs sm:text-sm sm:px-5 font-bold transition hover:shadow-md hover:-translate-y-0.5;
+  }
+  .block-section {
+    @apply py-14 lg:py-20 border-b border-black/15;
+  }
+}
