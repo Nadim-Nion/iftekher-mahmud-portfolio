@@ -3,11 +3,16 @@ import { createRoot } from "react-dom/client";
 import { Credentials } from "./Credentials";
 import { email, linkedin } from "./data";
 import "./style.css";
+import { Header } from "./components/Header";
+import { Experience } from "./components/Experience";
+import { Education } from "./components/Education";
+// @ts-ignore - Intro.jsx is a JavaScript component and does not provide a declaration file
+import { Intro } from "./components/Intro";
 
 
 function App() {
   return (
-    <div id="home" className="w-[90%] max-w-[1180px] mx-auto">
+    <div id="home" className="w-[90%] max-w-295 mx-auto">
       <Header />
       <main>
         <Intro />

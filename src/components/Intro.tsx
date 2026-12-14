@@ -1,7 +1,7 @@
 import { ArrowDown, Download, MapPin } from "lucide-react";
-import metrics from "../constant";
-import { asset } from "../utils";
-import { Gallery } from "./Gallery";
+import { asset } from "../data";
+import { Gallery } from "../Gallery";
+import { metrics } from "../constant";
 
 export const Intro = () => {
   return (

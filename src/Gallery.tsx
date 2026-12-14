@@ -1,7 +1,8 @@
-import { useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { photos, asset } from "./data";
-export function Gallery() {
+import { useState } from "react";
+import { asset, photos } from "./data";
+
+export const Gallery = () => {
   const [index, setIndex] = useState(0);
   const photo = photos[index];
   return (
@@ -41,4 +42,4 @@ export function Gallery() {
       </figcaption>
     </figure>
   );
-}
+};
