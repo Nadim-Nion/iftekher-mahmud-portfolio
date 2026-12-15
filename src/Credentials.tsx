@@ -83,7 +83,7 @@ export function Credentials() {
         <div className="flex h-full flex-col">
           <header className="flex items-center gap-3 border-b border-black/10 px-4 py-3">
             <div className="min-w-0 grow">
-              <h3 className="break-words text-base font-bold">
+              <h3 className="wrap-break-word text-base font-bold">
                 {preview?.title}
               </h3>
               <p className="text-sm text-black/65">{preview?.issuer}</p>
