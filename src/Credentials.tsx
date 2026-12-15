@@ -72,7 +72,7 @@ function CredentialThumbnail({ url, title, image }: ThumbnailProps) {
       ref={container}
       aria-hidden="true"
       className="
-        relative flex aspect-[4/3] w-full
+        relative flex aspect-4/3 w-full
         items-center justify-center
         overflow-hidden rounded-xl
         border border-black/10
@@ -129,8 +129,8 @@ function CredentialThumbnail({ url, title, image }: ThumbnailProps) {
                 className="
                   flex h-full w-full
                   items-center justify-center
-                  [&_canvas]:!h-auto
-                  [&_canvas]:!w-auto
+                  [&_canvas]:h-auto!
+                  [&_canvas]:w-auto!
                   [&_canvas]:max-h-[92%]
                   [&_canvas]:max-w-[92%]
                   [&_canvas]:object-contain
@@ -353,7 +353,7 @@ export function Credentials() {
             "
           >
             <div className="min-w-0 grow">
-              <h3 className="break-words text-base font-bold">
+              <h3 className="wrap-break-word text-base font-bold">
                 {preview?.title}
               </h3>
 
