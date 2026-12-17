@@ -24,7 +24,13 @@ export const Header = () => {
           " absolute inset-x-0 top-full bg-paper flex-col py-5 gap-5 font-semibold text-sm lg:static lg:flex lg:flex-row lg:gap-10 lg:py-0"
         }
       >
-        {["Home", "Experience", "Education", "Credentials"].map((label) => (
+        {[
+          "Home",
+          "Experience",
+          "Education",
+          "Credentials",
+          "Moments and Milestones",
+        ].map((label) => (
           <a
             key={label}
             className="hover:text-accent"
@@ -55,4 +61,4 @@ export const Header = () => {
       </div>
     </header>
   );
-}
+};
