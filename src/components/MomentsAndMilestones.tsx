@@ -31,7 +31,7 @@ const MomentsAndMilestones = () => {
     >
       {/* Section Heading */}
       <h2 id="milestones-heading">
-        Moments & Milestones<span>.</span>
+        Moments & Milestones<span></span>
       </h2>
 
       {/* Two Column Layout */}
