@@ -30,3 +30,12 @@ export const heroImages: HeroImage[] = [
     position: "center top",
   },
 ];
+
+// Navigation Links in Header Component
+export const navigation = [
+  { label: "Home", href: "#home" },
+  { label: "Experience", href: "#experience" },
+  { label: "Education", href: "#education" },
+  { label: "Credentials", href: "#credentials" },
+  { label: "Moments & Milestones", href: "#milestones" },
+];
