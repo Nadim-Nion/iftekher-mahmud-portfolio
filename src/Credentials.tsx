@@ -3,7 +3,6 @@ import worker from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 import { useEffect, useRef, useState } from "react";
 import { Document, Page, pdfjs } from "react-pdf";
 import { asset, groups } from "./data";
-import { Gallery } from "./Gallery";
 
 pdfjs.GlobalWorkerOptions.workerSrc = worker;
 

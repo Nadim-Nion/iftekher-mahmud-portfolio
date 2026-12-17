@@ -215,8 +215,8 @@ export const HeroSlider = () => {
         <div
           className="
             flex
-            aspect-[4/5]
-            sm:aspect-[4/3]
+            aspect-4/5
+            sm:aspect-4/3
             md:aspect-square
             transition-transform
             duration-700
@@ -259,7 +259,7 @@ export const HeroSlider = () => {
                   object-cover
                   select-none
                   transition-transform
-                  duration-[4500ms]
+                  duration-4500
                   ease-out
                   motion-reduce:transition-none
                   motion-reduce:scale-100
@@ -281,7 +281,7 @@ export const HeroSlider = () => {
             pointer-events-none
             absolute inset-x-0 bottom-0
             h-28 sm:h-32
-            bg-gradient-to-t
+            bg-linear-to-t
             from-black/50
             via-black/15
             to-transparent
