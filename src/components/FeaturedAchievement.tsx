@@ -44,7 +44,7 @@ export function FeaturedAchievement() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Open full photo in a new tab: ${current.alt}`}
-            className="block focus-visible:outline-offset-[-4px]"
+            className="block focus-visible:-outline-offset-4"
           >
             <img
               src={src}
