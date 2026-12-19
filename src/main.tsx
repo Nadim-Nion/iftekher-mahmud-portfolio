@@ -4,6 +4,7 @@ import { email, linkedin } from "./data";
 import { Credentials, Education, Experience, Header, Intro } from "./index";
 import "./style.css";
 import ProfessionalGallery from "./components/ProfessionalGallery";
+import { FeaturedAchievement } from "./components/FeaturedAchievement";
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <Header />
       <main>
         <Intro />
+        <FeaturedAchievement />
         <Experience />
         <Education />
         <Credentials />

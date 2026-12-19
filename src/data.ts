@@ -1,6 +1,7 @@
 export const email = "iftekhermahmud7@gmail.com";
 export const linkedin = "https://www.linkedin.com/in/iftekher-maruf/";
 export const asset = (file: string) => import.meta.env.BASE_URL + file;
+export const achievementImageBase = import.meta.env.BASE_URL;
 
 export const photos = [
   // {
@@ -89,3 +90,45 @@ export const groups = {
     ["member", "General Member", "Mar 2016 – Dec 2017"],
   ],
 };
+export const achievementImages = [
+  {
+    file: "stage.jpg",
+    title: "Telenor Youth Forum",
+    detail: "Bangladesh local round finalist · 2018",
+    alt: "Iftekher presenting his pitch on stage",
+  },
+  {
+    file: "crest.webp",
+    title: "Telenor Youth Forum",
+    detail: "One of 8 finalists from 1,400 applicants",
+    alt: "Wooden Telenor Youth Forum finalist plaque",
+  },
+] as const;
+
+export const tyfAchievement = {
+  title: "Telenor Youth Forum 2018",
+  recognition: "Bangladesh Local Round Finalist",
+  rank: "Top 8 out of 1,400 applicants",
+  summary: "I proposed using mobile network records to help rescue teams decide where to search first after a disaster, even when survivors could no longer call for help.",
+  story: [
+    {
+      heading: "The Bangladesh round",
+      text: "Telenor Group and the Nobel Peace Center created the Telenor Youth Forum to bring together young people using technology to solve social problems. Grameenphone organized the Bangladesh round. In 2018, I was selected as one of eight finalists from 1,400 applicants.",
+    },
+    {
+      heading: "Finding survivors after a disaster",
+      text: "Floods, cyclones and landslides can cut off entire communities in Bangladesh. When power fails and phone batteries run out, survivors may have no way to tell rescue teams where they are. Hours or even days can pass before help arrives.",
+    },
+    {
+      heading: "My proposal",
+      text: "I proposed mapping the last recorded connections between mobile phones and nearby cell towers. These records could give rescuers a rough idea of where phones were last active. Clusters on the map could help teams prioritize areas to search. The records could not confirm anyone’s current location or whether they needed help.",
+    },
+  ],
+  lessons: [
+    "How to turn a broad social problem into a specific proposal.",
+    "How to pitch an idea and defend my reasoning in front of expert judges.",
+    "Why responsible use of telecom data matters in disaster response.",
+  ],
+} as const;
+
+

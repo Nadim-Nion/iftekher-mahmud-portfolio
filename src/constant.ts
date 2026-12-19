@@ -34,6 +34,7 @@ export const heroImages: HeroImage[] = [
 // Navigation Links in Header Component
 export const navigation = [
   { label: "Home", href: "#home" },
+  { label: "Featured Achievement", href: "#featured-achievement" },
   { label: "Experience", href: "#experience" },
   { label: "Education", href: "#education" },
   { label: "Credentials", href: "#credentials" },
