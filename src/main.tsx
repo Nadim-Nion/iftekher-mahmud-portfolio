@@ -1,9 +1,9 @@
 import "@fontsource-variable/dm-sans";
 import { createRoot } from "react-dom/client";
-import MomentsAndMilestones from "./components/MomentsAndMilestones";
 import { email, linkedin } from "./data";
 import { Credentials, Education, Experience, Header, Intro } from "./index";
 import "./style.css";
+import ProfessionalGallery from "./components/ProfessionalGallery";
 
 function App() {
   return (
@@ -14,7 +14,7 @@ function App() {
         <Experience />
         <Education />
         <Credentials />
-        <MomentsAndMilestones />
+        <ProfessionalGallery />
       </main>
       <footer id="contact" className="py-16">
         <h2>

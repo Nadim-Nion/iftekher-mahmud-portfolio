@@ -3,18 +3,18 @@ export const linkedin = "https://www.linkedin.com/in/iftekher-maruf/";
 export const asset = (file: string) => import.meta.env.BASE_URL + file;
 
 export const photos = [
-  {
-    file: "stage.jpg",
-    title: "Telenor Youth Forum",
-    detail: "Grand finalist · Bangladesh, 2018",
-    alt: "Iftekher presenting his pitch on stage",
-  },
-  {
-    file: "crest.webp",
-    title: "Telenor Youth Forum",
-    detail: "Top 8 of 1,400 participants",
-    alt: "Wooden finalist plaque",
-  },
+  // {
+  //   file: "stage.jpg",
+  //   title: "Telenor Youth Forum",
+  //   detail: "Grand finalist · Bangladesh, 2018",
+  //   alt: "Iftekher presenting his pitch on stage",
+  // },
+  // {
+  //   file: "crest.webp",
+  //   title: "Telenor Youth Forum",
+  //   detail: "Top 8 of 1,400 participants",
+  //   alt: "Wooden finalist plaque",
+  // },
   {
     file: "market.webp",
     title: "Marketiniac",

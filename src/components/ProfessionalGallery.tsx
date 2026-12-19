@@ -22,16 +22,16 @@ const highlights = [
   },
 ];
 
-const MomentsAndMilestones = () => {
+const ProfessionalGallery = () => {
   return (
     <section
-      id="milestones"
-      aria-labelledby="milestones-heading"
+      id="gallery"
+      aria-labelledby="gallery-heading"
       className="scroll-mt-24 border-b border-black/15 py-12 md:py-16 xl:py-20"
     >
       {/* Section Heading */}
-      <h2 id="milestones-heading">
-        Moments & Milestones<span></span>
+      <h2 id="gallery-heading">
+        Gallery<span></span>
       </h2>
 
       {/* Two Column Layout */}
@@ -87,4 +87,4 @@ const MomentsAndMilestones = () => {
   );
 };
 
-export default MomentsAndMilestones;
+export default ProfessionalGallery;

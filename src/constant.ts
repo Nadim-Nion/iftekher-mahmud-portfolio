@@ -37,5 +37,5 @@ export const navigation = [
   { label: "Experience", href: "#experience" },
   { label: "Education", href: "#education" },
   { label: "Credentials", href: "#credentials" },
-  { label: "Moments & Milestones", href: "#milestones" },
+  { label: "Gallery", href: "#gallery" },
 ];
